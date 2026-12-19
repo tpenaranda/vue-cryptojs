@@ -1,6 +1,6 @@
 {
   "name": "vue-cryptojs",
-  "version": "2.4.9",
+  "version": "2.4.10",
   "description": "A small wrapper for integrating crypto-js into VueJS",
   "main": "dist/vue-cryptojs.min.js",
   "scripts": {
@@ -25,13 +25,13 @@
     "vue": ">= 2.0.0"
   },
   "devDependencies": {
-    "@babel/cli": "^8.0.1",
-    "@babel/core": "^8.0.1",
-    "@babel/preset-env": "^8.0.2",
-    "babel-preset-minify": "^0.5.2",
-    "vue": "^3.5.29"
+    "@babel/cli": "^8",
+    "@babel/core": "^8",
+    "@babel/preset-env": "^8",
+    "babel-preset-minify": "^0",
+    "vue": "^3"
   },
   "dependencies": {
-    "crypto-js": "^4.0.0"
+    "crypto-js": "^4"
   }
 }
